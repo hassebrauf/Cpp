@@ -19,7 +19,7 @@ int main() {
     temp = a;
     a = b;
     b = temp;
-
+o
     // Swap without using a third variable
     a = a + b;  // a = 5 + 10 = 15
     b = a - b;  // b = 15 - 10 = 5
