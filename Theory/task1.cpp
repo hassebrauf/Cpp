@@ -5,7 +5,7 @@ int main() {
 
     cout <<"Exercise 1: Pattern" <<endl<<endl;
     // Pattern (1) 
-    cout << "Pattern (1):\n";
+    cout << "Pattern (1)" << endl;
     cout << "  *  " << endl;
     cout << " *** " << endl;
     cout << "*****" << endl;
@@ -13,7 +13,7 @@ int main() {
     cout << "  *  " << endl << endl;
 
     // Pattern (2)
-    cout << "Pattern (2):\n";
+    cout << "Pattern (2)" << endl;
     cout << "**********" << endl;
     cout << "*        *" << endl;
     cout << "*        *" << endl;
@@ -21,7 +21,7 @@ int main() {
     cout << "**********" << endl << endl;
 
     // Pattern (3) 
-    cout << "Pattern (3):\n";
+    cout << "Pattern (3)" << endl;
     cout << "*" << endl;
     cout << "**" << endl;
     cout << "***" << endl;
@@ -29,7 +29,7 @@ int main() {
     cout << "*****" << endl << endl;
 
     // Pattern (4)
-    cout << "Pattern (4):\n";
+    cout << "Pattern (4)" << endl;
     cout << "    *" << endl;
     cout << "   **" << endl;
     cout << "  ***" << endl;
@@ -37,7 +37,7 @@ int main() {
     cout << "*****" << endl << endl;
 
     // Pattern (5) 
-    cout << "Pattern (5):\n";
+    cout << "Pattern (5)" << endl;
     cout << "*****" << endl;
     cout << "****" << endl;
     cout << "***" << endl;
@@ -45,7 +45,7 @@ int main() {
     cout << "*" << endl << endl;
 
     // Pattern (6)
-    cout << "Pattern (6):\n";
+    cout << "Pattern (6)" << endl;
     cout << "*****" << endl;
     cout << " ****" << endl;
     cout << "  ***" << endl;
