@@ -3,25 +3,25 @@ using namespace std;
 
 int main() {
 
-    // cout << "Task 01" << endl;
-    // int num1, num2;
-    // cout << "Enter two integers: ";
-    // cin >> num1 >> num2;
+    cout << "Task 01" << endl;
+    int num1, num2;
+    cout << "Enter two integers: ";
+    cin >> num1 >> num2;
 
-    // cout << "Num 1 = " << num1 << ", Num 2 = " << num2 << endl;
-    // cout << "Num 1 + Num 2 = " << num1 + num2 << endl;
-    // cout << "Num 1 - Num 2 = " << num1 - num2 << endl;
-    // cout << "Num 1 * Num 2 = " << num1 * num2 << endl;
-    // cout << "Num 1 / Num 2 = " << num1 / num2 << endl;
-    // cout << "Num 1 % Num 2 = " << num1 % num2 << endl;
+    cout << "Num 1 = " << num1 << ", Num 2 = " << num2 << endl;
+    cout << "Num 1 + Num 2 = " << num1 + num2 << endl;
+    cout << "Num 1 - Num 2 = " << num1 - num2 << endl;
+    cout << "Num 1 * Num 2 = " << num1 * num2 << endl;
+    cout << "Num 1 / Num 2 = " << num1 / num2 << endl;
+    cout << "Num 1 % Num 2 = " << num1 % num2 << endl;
 
-    // cout << "Task 02" << endl;
+    cout << "Task 02" << endl;
 
-    // int x1, y1, x2, y2;
-    // cout<<"Enter four integers value: ";
-    // cin>>x1>>y1>>x2>>y2;
-    // double distance = (x2 - x1)*(x2 - x1) + (y2 - y1)*(y2 - y1);
-    // cout<<"The distance between the two points is: " << distance << endl;
+    int x1, y1, x2, y2;
+    cout<<"Enter four integers value: ";
+    cin>>x1>>y1>>x2>>y2;
+    double distance = (x2 - x1)*(x2 - x1) + (y2 - y1)*(y2 - y1);
+    cout<<"The distance between the two points is: " << distance << endl;
 
     cout << "Task 03" << endl;
 
