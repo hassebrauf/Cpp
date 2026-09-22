@@ -38,7 +38,7 @@ int main() {
     cout<<"Price of bat is "<< bat << endl;
     cout<<"Price of ball is "<< ball << endl;
     cout<<"Total cost is "<< totalCost << endl;
-    salesTax = totalCost * 0.06; // Assuming 8% sales tax
+    salesTax = totalCost * 0.06; // Assuming 6% sales tax
     cout<<"Sales tax is "<< salesTax << endl;
     cout<<"Total amount after sales tax is "<< totalCost + salesTax << endl;
 
