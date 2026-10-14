@@ -211,9 +211,7 @@ int main()
                 count++;
                 break;
             default: 
-                cout <<"Invalid course"<<endl;
-
-                 
+                cout <<"Invalid course"<<endl;                 
         }
         cout <<"Add another course ? (Y/N): ";
         cin >>reverse;
