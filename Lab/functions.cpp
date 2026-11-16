@@ -53,7 +53,7 @@ int main()
     int temp;
     cout <<"Enter temperature in Celsius: ";
     cin >>temp;
-    cout <<"Temperature in Fahrenheit: "<<tempConvert(temp);
+    cout <<"Temperature in Fahrenheit: "<<tempConvert(temp)<<endl;
 
     cout <<"Task 5"<<endl<<endl;
     int basicSalary, allowance, taxAmount;
@@ -62,25 +62,27 @@ int main()
     cout <<"Your total salary is Rs."<<totalSalary(basicSalary, allowance)<<" before tax"<<endl;
     cout <<"Enter tax amount: ";
     cin >>taxAmount;
-    cout <<"Final salary: "<<finalSalary(totalSalary(basicSalary, allowance), taxAmount);
+    cout <<"Final salary: "<<finalSalary(totalSalary(basicSalary, allowance), taxAmount)<<endl;
 
     cout <<"Task 6"<<endl<<endl;
     int numForPrime;
     cout <<"Enter a number: ";
     cin >>numForPrime;
     checkPrime(numForPrime);
+    cout <<endl;
 
     cout <<"Task 7 "<<endl<<endl;
     float hour;
     cout <<"Enter Parking duration in hours: ";
     cin >>hour;
-    cout <<"Parking fee: Rs. "<<parkingFeeCal(hour);
+    cout <<"Parking fee: Rs. "<<parkingFeeCal(hour)<<endl;
 
     cout <<"Task 8"<<endl<<endl;
     int num1, num2, num3;
     cout <<"Enter three numbers: ";
     cin >>num1>>num2>>num3;
     findLargerNumner(num1, num2, num3);
+    cout <<endl;
     
     cout <<"Task 9"<<endl<<endl;
     int choice, n1, n2;
@@ -92,16 +94,16 @@ int main()
     switch(choice)
     {
         case 1:
-            cout<<n1<<" + "<<n2<<" = "<<addNum(n1, n2);
+            cout<<n1<<" + "<<n2<<" = "<<addNum(n1, n2)<<endl;
             break;
         case 2:
-            cout<<n1<<" - "<<n2<<" = "<<subNum(n1, n2);
+            cout<<n1<<" - "<<n2<<" = "<<subNum(n1, n2)<<endl;
             break;
         case 3:
-            cout<<n1<<" * "<<n2<<" = "<<mulNum(n1, n2);
+            cout<<n1<<" * "<<n2<<" = "<<mulNum(n1, n2)<<endl;
             break;
         case 4:
-            cout<<n1<<" / "<<n2<<" = "<<divNum(n1, n2);
+            cout<<n1<<" / "<<n2<<" = "<<divNum(n1, n2)<<endl;
             break;
         default:
             cout <<"Invalid choice"<<endl;
@@ -111,13 +113,14 @@ int main()
     int days;
     cout <<"Enter number of late days: ";
     cin >>days;
-    cout <<"Library fine: Rs. "<<libraryFineCal(days);
+    cout <<"Library fine: Rs. "<<libraryFineCal(days)<<endl;
 
     cout <<"Task 11"<<endl<<endl;
     int numForFactorial;
     cout <<"Enter a number: ";
     cin >>numForFactorial;
     factorialcal(numForFactorial);
+    cout <<endl;
     
     cout <<"Task 12"<<endl<<endl;
     float x1, x2, y1, y2;
