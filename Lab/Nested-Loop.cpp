@@ -63,18 +63,50 @@ int main()
         cout <<endl;
     }
 
-    cout <<"Task 6"<<endl<<endl;
-    int rows6, r6, c6;
-    cout <<"Enter rows: ";
-    cin >>rows6;
-    cout <<"Seat per row = 4"<<endl;
-    for(r6 = 1; r6 <= rows6; r6++)
+   // Shapes
+       int r, c;
+    for(r = 1; r <= 5; r++)
     {
-        cout <<"Row "<<r6<<": ";
-        for(c6 = 1; c6 <=4; c6++)
+        for(c = 1; c <= r; c++)
         {
-            
+            cout <<" *";
         }
+        cout <<endl;
+    }
+    cout <<endl<<endl<<endl;
+
+    for(r = 5; r >= 1; r--)
+    {
+        for(c = 1; c <= r; c++)
+        {
+            cout <<" *";
+        }
+        cout <<endl;
+    }
+    cout <<endl<<endl<<endl;
+
+    for(r = 1; r <= 6; r++)
+    {
+        for(c = 1; c <= 6; c++)
+        {
+            if(c <= r)
+                cout <<"";
+            else
+                cout <<"*";
+        }
+        cout <<endl;
+    }
+    cout <<endl<<endl<<endl;
+        for(r = 1; r <= 6; r++)
+    {
+        for(c = 1; c <= 6; c++)
+        {
+            if(c <= r)
+                cout <<" ";
+            else
+                cout <<" *";
+        }
+        cout <<endl;
     }
 
 }

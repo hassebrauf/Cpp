@@ -1,5 +1,7 @@
 #include<iostream>
 using namespace std;
-double showBalance(double balance){
+int main()
+{
+    cout <<"Hello World";
     return 0;
 }

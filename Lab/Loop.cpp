@@ -52,6 +52,7 @@ int main()
     }
     cout <<"Sum: "<<sum<<endl;
     cout <<"Count: "<<count<<endl;
+
     cout << "Task 4: ATM Transactions" << endl << endl;
     cout << "Enter 1 for deposit, 2 for withdrawal, 3 for exit" << endl;
 
@@ -134,7 +135,7 @@ int main()
 
     cout <<"Lab task 7: Resturant Order"<<endl<<endl;
 
-    int choice2, quantity, total = 0;
+    int choice2, quantity, total7 = 0;
     char again;
     cout <<"**********************************"<<endl;
     cout <<"*       Resturant Menu           *"<<endl;
@@ -153,19 +154,19 @@ int main()
         switch(choice2)
         {
             case 1:
-                total += 1999 * quantity;
+                total7 += 1999 * quantity;
                 cout <<"Total Bill: "<<total<<endl;
                 break;
             case 2:
-                total += 499 * quantity;
+                total7 += 499 * quantity;
                 cout <<"Total Bill: "<<total<<endl;
                 break;
             case 3:
-                total += 799 * quantity;
+                total7 += 799 * quantity;
                 cout <<"Total Bill: "<<total<<endl;
                 break;
             case 4:
-                total += 299 * quantity;
+                total7 += 299 * quantity;
                 cout <<"Total Bill: "<<total<<endl;
                 break;
             default:
@@ -187,7 +188,7 @@ int main()
     cout <<"* 3. English                   *"<<endl;
     cout <<"* 4. AICT                      *"<<endl;
     cout <<"********************************"<<endl;
-    int slect, count  = 0;
+    int slect, count8  = 0;
     char reverse;
     do{
         cout <<"Slect Course: ";
@@ -196,19 +197,19 @@ int main()
         {
             case 1:
                 cout <<"Slected course: Programming Fundamentals"<<endl;
-                count++;
+                count8++;
                 break;
             case 2:
                 cout <<"Slected course: Discrete Structure"<<endl;
-                count++;
+                count8++;
                 break;
             case 3:
                 cout <<"Slected course: English"<<endl;
-                count++;
+                count8++;
                 break;
             case 4:
                 cout <<"Slected course: AICT"<<endl;
-                count++;
+                count8++;
                 break;
             default: 
                 cout <<"Invalid course"<<endl;                 

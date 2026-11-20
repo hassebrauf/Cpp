@@ -5,13 +5,17 @@ int main()
     int choice, stdID, programChoice, feePerHour, credithour, marks, attendance, tutFee, scholarship, labCharges, discount, totalFee, finalFee, latePenalty;
     char lateFeeCheck;
     string name;
+
     cout <<"***************************************"<<endl;
     cout <<"*   UNIVERSITY FEE MANAGEMENT SYSTEM  *"<<endl;
     cout <<"***************************************"<<endl;
+
     cout <<"Enter 1 for caluclate fee"<<endl;
     cout <<"Enter 2 for exit"<<endl;
-    cout <<"Netr your choice: ";
+
+    cout <<"Entr your choice: ";
     cin >> choice;
+
     switch(choice){
         case 1:
             cout <<"Enter your ID: ";
@@ -19,6 +23,7 @@ int main()
             cout <<"Enter your name: ";
             cin.ignore();
             getline(cin, name);
+
             cout <<"******************************"<<endl;
             cout <<"*   Select Academic Program  *"<<endl;
             cout <<"******************************"<<endl;
@@ -26,8 +31,10 @@ int main()
             cout <<"* 2. BSSE                    *"<<endl;
             cout <<"* 3. BSIT                    *"<<endl;
             cout <<"******************************"<<endl;
+
             cout <<"Enter your choice: ";
             cin >>programChoice;
+            
             switch(programChoice)
             {
                 case 1:
