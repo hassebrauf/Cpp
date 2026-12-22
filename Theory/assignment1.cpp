@@ -395,57 +395,57 @@ int main()
         cout <<"Game over. Correct number is "<<num<<endl;
     }
 
-    // cout <<"Task 17: Shopping Cart and Checkout"<<endl<<endl;
-    // int price, quantity, choice17 ,subtotal, discount17, discountAmount, discountedTotal, delivery, finalAmount17;
-    // subtotal = 0;
-    // discount17 = 0;
-    // delivery = 0;
-    // while(true)
-    // {
-    //     cout <<"Enter item proce (o to stop): ";
-    //     cin >>price;
-    //     if(price == 0)
-    //         break;
-    //     if(price < 0){
-    //         cout <<"Invalid chocie"<<endl;
-    //         continue;
-    //     }
-    //     cout <<"Enter quantity: ";
-    //     cin>>quantity;
-    //     if(quantity <= 0){
-    //         cout <<"Invalid quamtity"<<endl;
-    //         continue;
-    //     }
-    //     subtotal = subtotal + (price * quantity);
-    //     cout <<"Slect discount"<<endl;
-    //     cout <<"1. No discount"<<endl;
-    //     cout <<"2. 5% discount"<<endl;
-    //     cout <<"3.10% discount"<<endl;
-    //     cout <<"Enter your choice: ";
-    //     cin >>choice17;
-    //     switch(choice17)
-    //     {
-    //         case 1:
-    //             discount17 = 0;
-    //             break;
-    //         case 2:
-    //             discount17 = 5;
-    //             break;
-    //         case 3:
-    //             discount17 = 10;
-    //             break;
-    //         default:
-    //             cout <<"Invalid choice"<<endl;
-    //     }
-    // }
-    // discountedTotal = calculateDiscount(subtotal, discount17);
-    // delivery = (discount >= 5000) ? 0: 200;
-    // finalAmount17 = discountedTotal + delivery;
-    // cout <<"       Customer Bill"<<endl;
-    // cout <<"SUbtotal: "<<subtotal<<endl;
-    // cout <<"Discount: "<<discount17<<"%"<<endl;
-    // cout <<"Delivery charges: "<<delivery<<endl;
-    // cout<<"Final payable amount: "<<finalAmount17;
+    cout <<"Task 17: Shopping Cart and Checkout"<<endl<<endl;
+    int price, quantity, choice17 ,subtotal, discount17, discountAmount, discountedTotal, delivery, finalAmount17;
+    subtotal = 0;
+    discount17 = 0;
+    delivery = 0;
+    while(true)
+    {
+        cout <<"Enter item proce (o to stop): ";
+        cin >>price;
+        if(price == 0)
+            break;
+        if(price < 0){
+            cout <<"Invalid chocie"<<endl;
+            continue;
+        }
+        cout <<"Enter quantity: ";
+        cin>>quantity;
+        if(quantity <= 0){
+            cout <<"Invalid quamtity"<<endl;
+            continue;
+        }
+        subtotal = subtotal + (price * quantity);
+        cout <<"Slect discount"<<endl;
+        cout <<"1. No discount"<<endl;
+        cout <<"2. 5% discount"<<endl;
+        cout <<"3.10% discount"<<endl;
+        cout <<"Enter your choice: ";
+        cin >>choice17;
+        switch(choice17)
+        {
+            case 1:
+                discount17 = 0;
+                break;
+            case 2:
+                discount17 = 5;
+                break;
+            case 3:
+                discount17 = 10;
+                break;
+            default:
+                cout <<"Invalid choice"<<endl;
+        }
+    }
+    discountedTotal = calculateDiscount(subtotal, discount17);
+    delivery = (discount >= 5000) ? 0: 200;
+    finalAmount17 = discountedTotal + delivery;
+    cout <<"       Customer Bill"<<endl;
+    cout <<"SUbtotal: "<<subtotal<<endl;
+    cout <<"Discount: "<<discount17<<"%"<<endl;
+    cout <<"Delivery charges: "<<delivery<<endl;
+    cout<<"Final payable amount: "<<finalAmount17;
     
     return 0;
 }
